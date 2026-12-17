@@ -1,0 +1,12 @@
+diff --git a/test/na/zoned/test_heuristic_placer.cpp b/test/na/zoned/test_heuristic_placer.cpp
+index fe38a0d..9259b45 100644
+--- a/test/na/zoned/test_heuristic_placer.cpp
++++ b/test/na/zoned/test_heuristic_placer.cpp
+@@ -14,7 +14,6 @@
+ #include <gmock/gmock-function-mocker.h>
+ #include <gmock/gmock-matchers.h>
+ #include <gtest/gtest.h>
+-#include <src/gtest-internal-inl.h>
+ #include <string>
+ #include <utility>
+ #include <vector>

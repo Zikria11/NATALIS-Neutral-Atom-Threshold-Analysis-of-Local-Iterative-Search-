@@ -1,0 +1,23 @@
+upstream/
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+*.pyc
+
+# Local research files and generated outputs
+envs/
+docs/
+logs/*
+!logs/upstream-revision.txt
+results/
+releases/
+experiments/**/README.md
+benchmarks/*
+!benchmarks/ids-paper/
+benchmarks/ids-paper/*
+!benchmarks/ids-paper/architecture.json
+!benchmarks/ids-paper/graphstate-60.qasm
+!benchmarks/ids-paper/requirements.lock
+.env
+.env.*

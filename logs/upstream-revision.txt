@@ -1,0 +1,4 @@
+dfedc6a89ff439f3c654d552a032be087737bd24
+https://github.com/munich-quantum-toolkit/qmap/pull/862
+✨ [NA] Add IDS Placement Method
+2025-12-13T21:10:58Z
